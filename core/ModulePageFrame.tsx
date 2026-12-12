@@ -20,7 +20,7 @@ export function ModulePageFrame({ manifest, children }: ModulePageFrameProps) {
     >
       <div
         style={{
-          maxWidth: '1200px',
+          maxWidth: '1040px',
           margin: '0 auto',
           padding: '1.75rem 1.5rem 3rem',
           fontFamily: 'var(--sans)',
